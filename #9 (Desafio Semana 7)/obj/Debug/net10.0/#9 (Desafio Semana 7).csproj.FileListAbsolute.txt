@@ -1,0 +1,14 @@
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\bin\Debug\net10.0\#9 (Desafio Semana 7).exe
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\bin\Debug\net10.0\#9 (Desafio Semana 7).deps.json
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\bin\Debug\net10.0\#9 (Desafio Semana 7).runtimeconfig.json
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\bin\Debug\net10.0\#9 (Desafio Semana 7).dll
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\bin\Debug\net10.0\#9 (Desafio Semana 7).pdb
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).GeneratedMSBuildEditorConfig.editorconfig
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).AssemblyInfoInputs.cache
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).AssemblyInfo.cs
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).csproj.CoreCompileInputs.cache
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).dll
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\refint\#9 (Desafio Semana 7).dll
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).pdb
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\#9 (Desafio Semana 7).genruntimeconfig.cache
+C:\Curso\Desafio Semana 7\#9 (Desafio Semana 7)\obj\Debug\net10.0\ref\#9 (Desafio Semana 7).dll
